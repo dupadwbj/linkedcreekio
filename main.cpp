@@ -8,8 +8,6 @@ extern "C" void cedar_thicket();
 
 int main() {
     remove_outermost_parentheses();
-    decode_at_index_tap();
-    make_change_min_coins_dp();
     quiet_spruce();
     brisk_spruce();
     gentle_prism();
