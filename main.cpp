@@ -8,6 +8,8 @@ extern "C" void cedar_thicket();
 
 int main() {
     remove_outermost_parentheses();
+    fibonacci_sum();
+    decode_at_index_tap();
     quiet_spruce();
     brisk_spruce();
     gentle_prism();
